@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { CheckCircle, Calendar, Users, MapPin, Download, ChevronRight } from 'lucide-react';
+import { CheckCircle, Calendar, MapPin, Download, ChevronRight } from 'lucide-react';
 import './Confirmation.css';
 
 export function Confirmation() {

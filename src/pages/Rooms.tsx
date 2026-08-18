@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Search, Filter, Wifi, Coffee, Wind, Users, BedDouble } from 'lucide-react';
+import { Filter, Wifi, Coffee, Wind, Users, BedDouble } from 'lucide-react';
 import './Rooms.css';
 
 // Mock data for rooms

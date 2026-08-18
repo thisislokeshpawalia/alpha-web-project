@@ -1,10 +1,9 @@
 import { useState } from 'react';
-import { useParams, Link } from 'react-router-dom';
-import { Wifi, Coffee, Wind, Users, BedDouble, Check, MapPin, Monitor, Maximize } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Users, BedDouble, Check, Maximize } from 'lucide-react';
 import './RoomDetails.css';
 
 export function RoomDetails() {
-  const { id } = useParams();
   const [activeImage, setActiveImage] = useState(0);
 
   // Mock data for the specific room
