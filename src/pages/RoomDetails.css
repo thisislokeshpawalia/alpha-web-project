@@ -1,0 +1,233 @@
+.room-gallery-section {
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-8);
+}
+
+.gallery-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+@media (min-width: 1024px) {
+  .gallery-grid {
+    flex-direction: row;
+    height: 600px;
+  }
+}
+
+.gallery-main {
+  flex: 1;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.gallery-main .main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity var(--transition-normal);
+}
+
+.gallery-thumbnails {
+  display: flex;
+  gap: var(--space-4);
+  overflow-x: auto;
+  padding-bottom: var(--space-2);
+}
+
+@media (min-width: 1024px) {
+  .gallery-thumbnails {
+    flex-direction: column;
+    width: 200px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-bottom: 0;
+    padding-right: var(--space-2);
+  }
+}
+
+.thumbnail {
+  flex: 0 0 120px;
+  height: 90px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: all var(--transition-fast);
+  border: 2px solid transparent;
+}
+
+@media (min-width: 1024px) {
+  .thumbnail {
+    flex: 0 0 130px;
+    width: 100%;
+  }
+}
+
+.thumbnail:hover, .thumbnail.active {
+  opacity: 1;
+}
+
+.thumbnail.active {
+  border-color: var(--color-secondary);
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Info Section */
+.room-info-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+}
+
+@media (min-width: 1024px) {
+  .room-info-layout {
+    grid-template-columns: 1fr 380px;
+  }
+}
+
+.details-header {
+  margin-bottom: var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-4);
+}
+
+.details-title {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-2);
+}
+
+.details-price .price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.room-quick-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+}
+
+.stat-item svg {
+  color: var(--color-secondary);
+}
+
+.details-section {
+  margin-bottom: var(--space-8);
+}
+
+.details-section h2 {
+  font-size: 1.75rem;
+  margin-bottom: var(--space-4);
+}
+
+.details-section p {
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+  line-height: 1.8;
+}
+
+.amenities-grid-detailed {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .amenities-grid-detailed {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.amenity-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+}
+
+.text-success {
+  color: var(--color-success);
+}
+
+/* Booking Sidebar */
+.booking-sidebar {
+  position: relative;
+}
+
+.booking-widget {
+  position: sticky;
+  top: 100px;
+}
+
+.widget-header {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+  padding: var(--space-4) var(--space-6);
+  border-bottom: none;
+}
+
+.widget-header h3 {
+  margin: 0;
+  color: var(--color-secondary);
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+}
+
+.widget-body {
+  padding: var(--space-6);
+}
+
+.price-summary {
+  margin: var(--space-6) 0;
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-4);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+  color: var(--color-text-secondary);
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-text-primary);
+}
+
+.widget-btn {
+  font-size: 1.125rem;
+  padding: var(--space-4);
+}
+
+.widget-note {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-top: var(--space-4);
+}

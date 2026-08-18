@@ -1,0 +1,44 @@
+.auth-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 80px);
+  background-color: var(--color-background);
+}
+
+.auth-card {
+  max-width: 450px;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6);
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-header h1 {
+  font-size: 2rem;
+  margin-bottom: var(--space-2);
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-4);
+  font-size: 0.875rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  cursor: pointer;
+  color: var(--color-text-secondary);
+}
+
+.forgot-password {
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.auth-footer p {
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,134 @@
+.confirmation-page {
+  background-color: var(--color-background);
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+}
+
+.confirmation-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.success-icon-wrap {
+  display: flex;
+  justify-content: center;
+  animation: scaleUp 0.5s ease-out;
+}
+
+@keyframes scaleUp {
+  0% { transform: scale(0); opacity: 0; }
+  80% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.confirmation-card {
+  text-align: left;
+  margin-top: var(--space-8);
+  box-shadow: var(--shadow-md);
+}
+
+.confirmation-header {
+  padding: var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  background-color: var(--color-surface-hover);
+}
+
+.booking-id {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-id span {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.booking-id strong {
+  font-size: 1.25rem;
+  color: var(--color-primary);
+}
+
+.btn-sm {
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.875rem;
+}
+
+.confirmation-body {
+  padding: var(--space-6);
+}
+
+.booking-details-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .booking-details-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.detail-label {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.detail-value {
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.stay-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-surface-hover);
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-md);
+}
+
+.stay-date {
+  display: flex;
+  align-items: flex-start;
+}
+
+.stay-date div {
+  display: flex;
+  flex-direction: column;
+}
+
+.stay-date span {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.hotel-address {
+  display: flex;
+  align-items: center;
+  padding-top: var(--space-6);
+  border-top: 1px dashed var(--color-border);
+}
+
+.confirmation-actions {
+  display: flex;
+  gap: var(--space-4);
+  justify-content: center;
+  flex-wrap: wrap;
+}
